@@ -1,4 +1,4 @@
-﻿// This program was assisted by AI (ChatGPT) as required by the project instructions.
+﻿
 
 using System;
 using System.Collections;
@@ -12,13 +12,7 @@ class CulturalSymbolSystem
         while (true)
         {
             Console.Clear();
-            Console.WriteLine("=== PHILIPPINE CULTURAL SYMBOL INFORMATION SYSTEM ===");
-            Console.WriteLine("[1] Display All Symbols");
-            Console.WriteLine("[2] Add Symbol");
-            Console.WriteLine("[3] Edit Symbol");
-            Console.WriteLine("[4] Remove Symbol");
-            Console.WriteLine("[5] Search Symbol");
-            Console.WriteLine("[6] Exit");
+            Console.WriteLine("=== PHILIPPINE CULTURAL SYMBOL INFORMATION SYSTEM ===\n [1] Display All Symbols\n [2] Add Symbol\n [3] Edit Symbols\n [4] Remove Symbol\n [5] Search Symbol\n [6] Exit");
             Console.Write("Choose an option: ");
 
             switch (Console.ReadLine())
@@ -127,7 +121,7 @@ class CulturalSymbolSystem
         Console.Write("Enter Symbol Name: ");
         string name = Console.ReadLine();
 
-        if (!symbols.ContainsKey(name))
+        if (!symbols.ContainsKey(name))   
         {
             Console.WriteLine("Symbol not found.");
             Console.ReadKey();
